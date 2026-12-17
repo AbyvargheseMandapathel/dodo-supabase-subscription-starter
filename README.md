@@ -215,3 +215,42 @@ You can deploy this project instantly using the button below:
 
 This project was originally created by [Darshan Gowda](https://github.com/darshansrc).
 
+<!-- openbot-details -->
+## Detailed overview
+
+- **Main language:** not detected
+- **Key dependencies:** @dodopayments/nextjs, @hookform/resolvers, @radix-ui/react-accordion, @radix-ui/react-alert-dialog, @radix-ui/react-aspect-ratio, @radix-ui/react-avatar, @radix-ui/react-checkbox, @radix-ui/react-collapsible, @radix-ui/react-context-menu, @radix-ui/react-dialog, @radix-ui/react-dropdown-menu, @radix-ui/react-hover-card
+- **Last updated:** 2026-04-27
+- **License:** GNU General Public License v3.0
+
+### Project structure
+
+- `.env.example`
+- `.gitignore`
+- `.husky/`
+- `LICENSE`
+- `actions/`
+- `app/`
+- `assets/`
+- `bun.lock`
+- `components.json`
+- `components/`
+- `drizzle.config.ts`
+- `eslint.config.mjs`
+- `hooks/`
+- `lib/`
+- `next.config.ts`
+- `package-lock.json`
+- `package.json`
+- `postcss.config.mjs`
+- `public/`
+- `supabase/`
+- `tsconfig.json`
+- `types/`
+
+### Getting started
+
+```bash
+npm install
+npm start
+```
